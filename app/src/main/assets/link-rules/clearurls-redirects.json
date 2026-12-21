@@ -2,7 +2,9 @@
  {
   "name": "LinkedIn",
   "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com",
-  "exceptions": [],
+  "exceptions": [
+   "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?linkedin\\.com\\/flagship-web\\/jobs\\/search-results\\/"
+  ],
   "redirections": [
    "^https?:\\/\\/(?:[a-z0-9.-]*\\.)?linkedin\\.com\\/(?:redir\\/redirect|safety\\/go)\\/?\\?(?:url=|[^#]*?&url=)(https?(?::|%3[Aa])(?:\\/|%2[Ff]){2}[^&#]+)"
   ]
@@ -361,7 +363,7 @@
  },
  {
   "name": "reddit",
-  "urlPattern": "^https?:\\/\\/(?:[a-z0-9-]+\\.)*?reddit.com",
+  "urlPattern": "^https?:\\/\\/(?:(?:[a-z0-9-]+\\.)*?reddit.com|click\\.redditmail\\.com\\/.*?url=)",
   "exceptions": [],
   "redirections": [
    "^https?:\\/\\/out\\.reddit\\.com\\/.*?url=([^&]*)",
